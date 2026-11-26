@@ -1,0 +1,14 @@
+# Netlify must publish Vite's build output. The source index.html
+# loads /main.jsx, which browsers cannot execute, so the page stays blank.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Serve the app for any path that is not a real file.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
