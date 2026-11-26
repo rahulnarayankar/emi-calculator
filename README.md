@@ -10,6 +10,12 @@ Development server:
 https://emi-calculator-bice-five.vercel.app/
 ```
 
+Netlify:
+
+```text
+https://flourishing-muffin-b3009e.netlify.app/
+```
+
 ## Vercel Settings
 
 Use these settings if Vercel asks for them:
